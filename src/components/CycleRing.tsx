@@ -63,7 +63,7 @@ export default function CycleRing({ day, totalDays = 28 }: CycleRingProps) {
           <span className="text-5xl font-bold text-slate-800">{day}</span>
           <span className="text-xs text-slate-500 font-medium mt-0.5">Umunsi</span>
           <span className="text-[10px] text-slate-400 mt-1 text-center px-4 leading-tight">
-            {nextPeriodText} ibura ngo ugire mihango
+           ubu {nextPeriodText} uvuye none uzagira imihango 
           </span>
         </div>
       </div>
